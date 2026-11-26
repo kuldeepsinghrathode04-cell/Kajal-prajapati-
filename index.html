@@ -1,0 +1,471 @@
+ <!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Kajal Prajapati Ma'am | HR • Sagar Company</title>
+
+  <!-- Google Fonts: Great Vibes (Script), Playfair Display (Editorial Serif), Poppins (Clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Palette & Fonts Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            script: ['"Great Vibes"', 'cursive'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Poppins"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            plum: {
+              950: '#140515',
+              900: '#240924',
+              800: '#3b0f38',
+              700: '#56174e',
+            },
+            wine: {
+              900: '#2c0a1f',
+              800: '#4a1232',
+            },
+            rosegold: {
+              100: '#fdeef3',
+              200: '#f9d4e0',
+              300: '#f2aac2',
+              400: '#e57fa1',
+              500: '#d15a83',
+            },
+            champagne: {
+              100: '#fff9ec',
+              200: '#fcebc6',
+              300: '#f6d48d',
+              400: '#eab556',
+              500: '#cd9b38',
+            },
+            cream: '#fffaf5',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Visual Polish & Smooth GPU-Composited Animations -->
+  <style>
+    html, body {
+      overflow-x: hidden;
+      background-color: #140515;
+    }
+
+    /* Royal deep plum, midnight wine & rose-gold festive backdrop */
+    .festive-bg {
+      background:
+        radial-gradient(circle at 16% 14%, rgba(229, 127, 161, 0.24) 0%, transparent 45%),
+        radial-gradient(circle at 86% 20%, rgba(234, 181, 86, 0.20) 0%, transparent 44%),
+        radial-gradient(circle at 50% 82%, rgba(122, 22, 74, 0.36) 0%, transparent 56%),
+        linear-gradient(160deg, #140515 0%, #2c0a1f 48%, #18061a 100%);
+    }
+
+    /* Shimmering champagne & rose-gold text gradient */
+    .gold-shimmer-text {
+      background: linear-gradient(
+        110deg,
+        #f6d48d 10%,
+        #fff6df 35%,
+        #f2aac2 55%,
+        #eab556 80%,
+        #fff6df 100%
+      );
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerText 5.5s linear infinite;
+    }
+
+    @keyframes shimmerText {
+      0% { background-position: 0% center; }
+      100% { background-position: 220% center; }
+    }
+
+    /* Gentle floating motion for gift box */
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(1.5deg); }
+    }
+    .animate-float-gentle {
+      animation: floatGentle 3.6s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    /* Floating festive balloons */
+    @keyframes balloonFloat {
+      0%, 100% { transform: translateY(0px) translateX(0px) rotate(-1.5deg); }
+      50% { transform: translateY(-16px) translateX(6px) rotate(2deg); }
+    }
+    .balloon-slow { animation: balloonFloat 7.5s ease-in-out infinite; will-change: transform; }
+    .balloon-medium { animation: balloonFloat 6s ease-in-out infinite; will-change: transform; }
+    .balloon-fast { animation: balloonFloat 5.2s ease-in-out infinite; will-change: transform; }
+
+    /* Soft pulsing golden glow on primary CTA buttons */
+    @keyframes glowPulse {
+      0%, 100% {
+        box-shadow: 0 0 18px rgba(246, 212, 141, 0.42), 0 0 34px rgba(229, 127, 161, 0.30);
+      }
+      50% {
+        box-shadow: 0 0 28px rgba(246, 212, 141, 0.78), 0 0 52px rgba(229, 127, 161, 0.52);
+      }
+    }
+    .btn-glow {
+      animation: glowPulse 2.8s ease-in-out infinite;
+    }
+
+    /* Twinkling golden stars */
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.82); }
+      50% { opacity: 1; transform: scale(1.22); }
+    }
+    .sparkle-twinkle {
+      animation: twinkle 3.2s ease-in-out infinite;
+      will-change: transform, opacity;
+    }
+
+    /* Ambient drifting gold dust particles (CSS GPU-friendly) */
+    @keyframes floatDust {
+      0% { transform: translateY(0px) scale(0.85); opacity: 0; }
+      20% { opacity: 0.75; }
+      80% { opacity: 0.65; }
+      100% { transform: translateY(-90px) scale(1.1); opacity: 0; }
+    }
+    .gold-dust {
+      position: fixed;
+      border-radius: 9999px;
+      pointer-events: none;
+      background: radial-gradient(circle, #fff9ec 0%, #f6d48d 55%, transparent 100%);
+      animation: floatDust var(--dur, 9s) ease-in-out infinite;
+      animation-delay: var(--delay, 0s);
+      will-change: transform, opacity;
+    }
+
+    /* Candle flame gentle flicker */
+    @keyframes flameFlicker {
+      0%, 100% { transform: scale(1, 1) rotate(-2deg); opacity: 0.98; }
+      33% { transform: scale(0.94, 1.07) rotate(2deg); opacity: 1; }
+      66% { transform: scale(1.05, 0.95) rotate(-1deg); opacity: 0.94; }
+    }
+    .candle-flame {
+      transform-origin: center bottom;
+      transform-box: fill-box;
+      animation: flameFlicker 0.85s ease-in-out infinite;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .candle-flame.extinguished {
+      opacity: 0;
+      transform: scale(0.1);
+      animation: none;
+    }
+
+    /* Smoke wisp rising after candles are blown out */
+    @keyframes smokeRise {
+      0% { opacity: 0; transform: translateY(4px) scale(0.6); }
+      25% { opacity: 0.85; transform: translateY(-8px) scale(1); }
+      100% { opacity: 0; transform: translateY(-38px) translateX(6px) scale(1.55); }
+    }
+    .smoke-wisp {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center bottom;
+    }
+    .smoke-wisp.active {
+      animation: smokeRise 2.2s ease-out forwards;
+    }
+
+    /* Equalizer bars inside floating music control pill */
+    @keyframes eqBounce {
+      0%, 100% { transform: scaleY(0.32); }
+      50% { transform: scaleY(1); }
+    }
+    .eq-bar {
+      transform-origin: bottom;
+      animation: eqBounce 0.8s ease-in-out infinite;
+    }
+    .eq-paused .eq-bar {
+      animation: none;
+      transform: scaleY(0.28);
+    }
+
+    /* Glassmorphic Rose-Gold Card Surface */
+    .glass-rosegold-card {
+      background: linear-gradient(
+        145deg,
+        rgba(59, 15, 56, 0.72) 0%,
+        rgba(36, 9, 36, 0.84) 55%,
+        rgba(74, 18, 50, 0.68) 100%
+      );
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow:
+        0 24px 70px rgba(0, 0, 0, 0.55),
+        0 0 36px rgba(229, 127, 161, 0.16),
+        inset 0 1px 1px rgba(255, 249, 236, 0.22);
+    }
+
+    /* Smooth fade-in-up reveal animation */
+    @keyframes fadeUpIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .reveal-fade {
+      animation: fadeUpIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Custom sleek champagne-gold volume range slider */
+    input[type="range"].volume-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 4px;
+      border-radius: 9999px;
+      background: rgba(252, 235, 198, 0.28);
+      outline: none;
+    }
+    input[type="range"].volume-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, #fff6df, #eab556);
+      border: 1.5px solid #240924;
+      cursor: pointer;
+      box-shadow: 0 0 8px rgba(246, 212, 141, 0.7);
+    }
+    input[type="range"].volume-slider::-moz-range-thumb {
+      width: 14px;
+      height: 14px;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, #fff6df, #eab556);
+      border: 1.5px solid #240924;
+      cursor: pointer;
+      box-shadow: 0 0 8px rgba(246, 212, 141, 0.7);
+    }
+  </style>
+</head>
+<body class="festive-bg text-cream font-sans antialiased selection:bg-rosegold-400/40 selection:text-champagne-100 min-h-screen relative">
+
+  <!-- =========================================================
+       NATIVE HTML5 AUDIO ELEMENTS (BACKED BY PRE-RENDERED WAV BLOBS)
+       Guarantees zero stuttering, zero breaking, crystal-clear sound
+       ========================================================= -->
+  <audio id="bgMusic" loop preload="auto" playsinline></audio>
+  <audio id="chimeSound" preload="auto" playsinline></audio>
+
+  <!-- =========================================================
+       AMBIENT FLOATING GOLDEN SPARKLES (Lightweight CSS Layer)
+       ========================================================= -->
+  <div id="ambientSparkles" class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       OPTIMIZED FULLSCREEN CONFETTI CANVAS (Auto-pauses when idle)
+       ========================================================= -->
+  <canvas
+    id="celebrationCanvas"
+    class="fixed inset-0 w-full h-full pointer-events-none z-40"
+    aria-hidden="true"
+  ></canvas>
+
+  <!-- =========================================================
+       FLOATING TOAST NOTIFICATION (Replaces browser alert())
+       ========================================================= -->
+  <div
+    id="toastMessage"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-plum-900/95 border border-champagne-300/50 text-champagne-100 text-sm font-medium shadow-2xl backdrop-blur-md transition-all duration-300 opacity-0 translate-y-4 pointer-events-none text-center max-w-[90vw]"
+  ></div>
+
+  <!-- =========================================================
+       1. GIFT SURPRISE SPLASH SCREEN OVERLAY
+       (Plays native pre-rendered WAV music cleanly on user tap)
+       ========================================================= -->
+  <div
+    id="welcomeOverlay"
+    class="fixed inset-0 z-50 flex items-center justify-center p-5 festive-bg transition-all duration-700 ease-in-out"
+  >
+    <!-- Ambient radial halo -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90vw] max-w-lg h-[90vw] max-h-[32rem] rounded-full bg-rosegold-400/15 blur-3xl"></div>
+    </div>
+
+    <!-- Splash Invitation Card -->
+    <div class="relative w-full max-w-md rounded-3xl glass-rosegold-card border border-rosegold-300/45 p-7 sm:p-10 text-center">
+      <!-- Corner Golden Sparkles -->
+      <span class="sparkle-twinkle absolute top-5 left-6 text-champagne-300 text-lg select-none">✦</span>
+      <span class="sparkle-twinkle absolute top-7 right-7 text-rosegold-300 text-sm select-none" style="animation-delay: 0.9s;">✦</span>
+      <span class="sparkle-twinkle absolute bottom-6 left-8 text-rosegold-200 text-xs select-none" style="animation-delay: 1.4s;">✦</span>
+      <span class="sparkle-twinkle absolute bottom-6 right-8 text-champagne-300 text-base select-none" style="animation-delay: 0.4s;">✦</span>
+
+      <!-- Role & Company Pill -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-champagne-400/15 border border-champagne-300/40 text-champagne-200 text-xs tracking-widest uppercase font-medium mb-5">
+        <span>✨ HR &bull; Sagar Company ✨</span>
+      </div>
+
+      <!-- Animated Glowing Gift Box SVG -->
+      <div class="relative mx-auto w-28 h-28 sm:w-32 sm:h-32 mb-5 animate-float-gentle flex items-center justify-center">
+        <div class="absolute inset-2 rounded-full bg-champagne-300/25 blur-xl"></div>
+        <svg viewBox="0 0 120 120" class="relative w-full h-full drop-shadow-[0_12px_24px_rgba(246,212,141,0.45)]" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Gift Box Base -->
+          <rect x="20" y="52" width="80" height="54" rx="10" fill="url(#giftBaseGrad)" stroke="#fcebc6" stroke-width="2" />
+          <!-- Vertical Ribbon on Base -->
+          <rect x="52" y="52" width="16" height="54" fill="url(#ribbonGrad)" />
+          <!-- Gift Lid -->
+          <rect x="14" y="36" width="92" height="20" rx="8" fill="url(#giftLidGrad)" stroke="#fcebc6" stroke-width="2" />
+          <!-- Vertical Ribbon on Lid -->
+          <rect x="52" y="36" width="16" height="20" fill="url(#ribbonGrad)" />
+          <!-- Bow Loops -->
+          <path d="M60 36 C44 12, 22 18, 32 34 C38 42, 54 38, 60 36 Z" fill="url(#ribbonGrad)" stroke="#fff9ec" stroke-width="1.5" />
+          <path d="M60 36 C76 12, 98 18, 88 34 C82 42, 66 38, 60 36 Z" fill="url(#ribbonGrad)" stroke="#fff9ec" stroke-width="1.5" />
+          <circle cx="60" cy="36" r="6" fill="#fff6df" stroke="#cd9b38" stroke-width="2" />
+          <!-- Sparkles around Gift -->
+          <circle cx="24" cy="22" r="2.5" fill="#f6d48d" />
+          <circle cx="98" cy="24" r="2" fill="#f9d4e0" />
+          <circle cx="105" cy="48" r="2.5" fill="#f6d48d" />
+          <defs>
+            <linearGradient id="giftBaseGrad" x1="20" y1="52" x2="100" y2="106" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#d15a83" />
+              <stop offset="1" stop-color="#871f4f" />
+            </linearGradient>
+            <linearGradient id="giftLidGrad" x1="14" y1="36" x2="106" y2="56" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#e57fa1" />
+              <stop offset="1" stop-color="#ae3764" />
+            </linearGradient>
+            <linearGradient id="ribbonGrad" x1="52" y1="18" x2="68" y2="106" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#fff6df" />
+              <stop offset="0.5" stop-color="#f6d48d" />
+              <stop offset="1" stop-color="#cd9b38" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <!-- Splash Heading -->
+      <p class="text-rosegold-200 text-xs sm:text-sm uppercase tracking-[0.18em] font-medium mb-2">
+        A Special Birthday Surprise For
+      </p>
+      <h1 class="font-script text-5xl sm:text-6xl gold-shimmer-text leading-tight mb-3 py-1">
+        Kajal Prajapati Ma'am
+      </h1>
+      <p class="text-cream/80 text-sm sm:text-base leading-relaxed mb-7">
+        Tap below to unwrap your birthday celebration &amp; crystal-clear melody.
+      </p>
+
+      <!-- Open Surprise Button -->
+      <button
+        id="openSurpriseBtn"
+        type="button"
+        class="btn-glow w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-gradient-to-r from-champagne-400 via-rosegold-300 to-champagne-300 text-plum-950 font-semibold text-base sm:text-lg tracking-wide shadow-xl hover:scale-[1.03] active:scale-[0.98] transition-transform duration-200 cursor-pointer"
+      >
+        <span>Open Your Surprise</span>
+        <span class="text-xl" aria-hidden="true">🎁</span>
+      </button>
+
+      <!-- Subtle Sender Credit -->
+      <p class="mt-6 text-xs text-champagne-200/80 italic font-serif">
+        By your little brother, Kuldeep Singh Rathod
+      </p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FLOATING TOP-RIGHT MUSIC CONTROL PILL
+       Includes Play/Pause with Equalizer + Mute/Unmute + Volume Slider
+       ========================================================= -->
+  <div
+    id="musicControlPill"
+    class="fixed top-4 right-4 z-40 hidden items-center gap-2 px-3 py-2 rounded-full bg-plum-900/90 border border-champagne-300/45 text-champagne-100 shadow-2xl backdrop-blur-md transition-all duration-200"
+  >
+    <!-- Play / Pause Toggle -->
+    <button
+      id="musicToggleBtn"
+      type="button"
+      aria-label="Play or Pause Birthday Music"
+      aria-pressed="false"
+      class="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-full hover:bg-plum-800/80 active:scale-95 transition-all cursor-pointer"
+    >
+      <span id="soundWaveIndicator" class="flex items-end gap-[3px] h-4 w-4 eq-paused" aria-hidden="true">
+        <span class="eq-bar w-[3px] h-full rounded-full bg-champagne-300" style="animation-delay: 0s;"></span>
+        <span class="eq-bar w-[3px] h-full rounded-full bg-rosegold-300" style="animation-delay: 0.2s;"></span>
+        <span class="eq-bar w-[3px] h-full rounded-full bg-champagne-300" style="animation-delay: 0.4s;"></span>
+      </span>
+      <span id="musicLabel" class="text-xs sm:text-sm font-medium tracking-wide whitespace-nowrap">Play</span>
+    </button>
+
+    <!-- Subtle Vertical Divider -->
+    <span class="w-[1px] h-5 bg-champagne-300/25"></span>
+
+    <!-- Quick Mute / Unmute Icon Button -->
+    <button
+      id="muteToggleBtn"
+      type="button"
+      aria-label="Mute or Unmute Music"
+      class="inline-flex items-center justify-center w-8 h-8 rounded-full hover:bg-plum-800/80 active:scale-95 text-champagne-200 transition-all cursor-pointer"
+      title="Mute / Unmute"
+    >
+      <!-- Speaker On Icon -->
+      <svg id="iconVolumeOn" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      </svg>
+      <!-- Speaker Muted Icon -->
+      <svg id="iconVolumeMuted" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <line x1="23" y1="9" x2="17" y2="15"></line>
+        <line x1="17" y1="9" x2="23" y2="15"></line>
+      </svg>
+    </button>
+
+    <!-- Volume Slider (Visible on sm+ screens, compact and smooth) -->
+    <div class="hidden sm:flex items-center pr-1.5">
+      <input
+        id="volumeSlider"
+        type="range"
+        min="0"
+        max="1"
+        step="0.05"
+        value="0.85"
+        aria-label="Music Volume"
+        class="volume-slider w-16 md:w-20"
+      />
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MAIN BIRTHDAY CELEBRATION CONTENT
+       ========================================================= -->
+  <main id="mainContent" class="relative z-10 opacity-0 pointer-events-none transition-opacity duration-700">
+
+    <!-- =======================================================
+         2. FESTIVE HERO SECTION
+         ======================================================= -->
+    <header class="relative min-h-[88vh] flex flex-col items-center justify-center px-4 pt-24 pb-14 text-center overflow-hidden">
+
+      <!-- Floating Decorative Balloons & Twinkling Stars -->
+      <div class="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
+        <!-- Left Rose-Gold Balloon -->
+        <svg class="balloon-slow absolute top-16 -left-4 sm:left-8 w-20 sm:w-28 opacity-75" viewBox="0 0 80 140" fill="none">
+          <ellipse cx="40" cy="46" rx="30" ry="38" fill="url(#bRose)" />
+          <ellipse cx="29" cy="32" rx="7" ry="12" fill="white" fill-opacity="0.28" transform="rotate(-18 29 32)" />
+          <path d="M36 84 L44 84 L40 90 Z" fill="#d15a83" />
+          <path d="M40 90 Q32 110 42 135" stroke="#f6d48d" stroke-width="1.5" stroke-opacity="0.65" fill="none" />
+          <defs>
+            <radialGradient id="bRose" cx="35%" cy="30%" r="70%">
+              <stop stop-color="#f9d4e0" />
+              <stop offset="0.55" stop-color="#e57fa1" />
+              <s
